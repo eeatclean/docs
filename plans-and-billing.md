@@ -1,11 +1,11 @@
 ---
 title: Plans and billing
-description: EEATClean plans, extra analyses, several websites, renewal and cancellation.
+description: EEATClean plans and prices, how analyses are counted, extra analysis packs, several websites, renewal, plan changes and cancellation.
 ---
 
 # Plans and billing
 
-You start with 3 free analyses, with no card. To continue, you choose a monthly plan.
+You start with 3 free analyses, with no card. To continue, you choose a monthly plan. This page explains the plans, how analyses are counted, and how to change or cancel.
 
 ## Plans
 
@@ -15,13 +15,25 @@ You start with 3 free analyses, with no card. To continue, you choose a monthly 
 | Growth | €99 per month | 60 |
 | Scale | €199 per month | 150 |
 
-Every plan includes the same deep analysis, with live sources, the Action Center, [monitoring](monitoring.md) and your full history. Current prices are always on the [pricing page](https://eeatclean.com/pricing.html).
+Every plan includes the same deep analysis with live sources, the Action Center, [monitoring](monitoring.md), CSV export and your full history. Current prices are always on the [pricing page](https://eeatclean.com/pricing.html).
+
+## How analyses are counted
+
+| Action | Analyses used |
+| --- | --- |
+| Importing your articles | 0 |
+| Checking that your website can be read | 0 |
+| Analyzing an article | 1 |
+| Rescanning an article | 1 |
+| A scheduled monitoring check | 1 |
+| Marking an article as fixed | 0 |
+| An analysis that fails for a technical reason | 0 |
+
+Unused analyses don't carry over. Your allowance renews at the start of each billing period.
 
 ## How billing works
 
 - The first month is charged when you subscribe. The plan then renews every month on that date.
-- Each analysis or rescan of an article uses one analysis. An analysis that fails for a technical reason doesn't.
-- Unused analyses don't carry over. Your allowance renews at the start of each billing period.
 - Payments go through Stripe. EEATClean never sees your full card number.
 
 ## Extra analyses
@@ -42,7 +54,7 @@ Each plan covers one website, with its own analyses and billing. To add another 
 
 ## Change or cancel
 
-- To change plan, contact us at [support@eeatclean.com](mailto:support@eeatclean.com). Your articles, reports and history are kept.
-- To cancel, use your account and confirm your choice. No email or call is needed. You keep access until the end of the period you paid for, and your data stays saved.
+- **Change plan**: contact us at [contact@eeatclean.com](mailto:contact@eeatclean.com). Your articles, reports and history are kept.
+- **Cancel**: use your account and confirm your choice. No email or call is needed. You keep access until the end of the period you paid for, and your data stays saved.
 
 The full terms are in our [Terms of Service](https://eeatclean.com/terms-of-service.html) and [refund policy](https://eeatclean.com/refund-policy.html).
